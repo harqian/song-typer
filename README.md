@@ -1,6 +1,10 @@
 # song typer
 
+**[install from Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/song-typer/)**
+
 song typer is a Firefox WebExtension that turns eligible typing events into sequential notes from bundled MIDI files. the background script owns the shared note cursor, so typing in any tab advances the same selected track.
+
+![song typer popup](song_typer.png)
 
 ## requirements
 
