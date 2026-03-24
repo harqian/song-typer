@@ -1,0 +1,163 @@
+:root {
+  color-scheme: light;
+  font-family: "Palatino Linotype", Palatino, serif;
+  background:
+    linear-gradient(135deg, rgba(191, 215, 234, 0.75), transparent 45%),
+    linear-gradient(180deg, #f7f8fb 0%, #dfe5ef 100%);
+  color: #18212d;
+}
+
+body {
+  margin: 0;
+}
+
+.options-shell {
+  min-height: 100vh;
+  padding: 32px 24px 48px;
+}
+
+.options-hero {
+  max-width: 720px;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.options-hero p:last-child {
+  max-width: 56ch;
+  line-height: 1.5;
+}
+
+.options-panel {
+  max-width: 1080px;
+}
+
+.options-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.options-card {
+  padding: 20px;
+  border: 1px solid rgba(24, 33, 45, 0.12);
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.options-card-head {
+  margin-bottom: 16px;
+}
+
+.options-card h2 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+}
+
+.options-card-head p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.track-list,
+.host-list {
+  display: grid;
+  gap: 10px;
+}
+
+.track-row,
+.host-row,
+.options-toggle,
+.options-field {
+  display: grid;
+  gap: 8px;
+}
+
+.track-row {
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  padding: 12px;
+  border: 1px solid rgba(24, 33, 45, 0.12);
+  background: rgba(247, 248, 251, 0.85);
+}
+
+.track-row.is-selected {
+  border-color: rgba(24, 33, 45, 0.38);
+  background: rgba(228, 239, 248, 0.9);
+}
+
+.track-copy {
+  display: grid;
+  gap: 4px;
+}
+
+.track-copy small {
+  opacity: 0.8;
+}
+
+.options-toggle {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.options-field {
+  margin-bottom: 16px;
+}
+
+.options-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.host-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.host-form input,
+.options-actions button,
+.host-row button {
+  border: 1px solid rgba(24, 33, 45, 0.16);
+  background: rgba(255, 255, 255, 0.9);
+  color: inherit;
+  padding: 10px 12px;
+}
+
+.host-form input {
+  flex: 1;
+}
+
+.host-row {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid rgba(24, 33, 45, 0.12);
+  background: rgba(247, 248, 251, 0.85);
+}
+
+.empty-state {
+  margin: 0;
+  opacity: 0.75;
+}
+
+@media (max-width: 720px) {
+  .options-shell {
+    padding: 24px 16px 40px;
+  }
+
+  .host-form,
+  .options-actions {
+    flex-direction: column;
+  }
+}

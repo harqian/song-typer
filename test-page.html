@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>song typer test page</title>
+    <style>
+      :root {
+        font-family: Georgia, "Times New Roman", serif;
+        color: #1d1d1d;
+        background:
+          radial-gradient(circle at top, rgba(255, 210, 120, 0.35), transparent 45%),
+          linear-gradient(180deg, #f8f4ea 0%, #ece3d1 100%);
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+      }
+
+      main {
+        max-width: 820px;
+        margin: 0 auto;
+        padding: 48px 20px 64px;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: clamp(2rem, 4vw, 3.2rem);
+      }
+
+      p {
+        line-height: 1.5;
+      }
+
+      .grid {
+        display: grid;
+        gap: 18px;
+        margin-top: 28px;
+      }
+
+      .card {
+        padding: 18px;
+        border: 1px solid rgba(29, 29, 29, 0.12);
+        background: rgba(255, 255, 255, 0.72);
+      }
+
+      label,
+      .label {
+        display: grid;
+        gap: 8px;
+        font-weight: 600;
+      }
+
+      input,
+      textarea,
+      [contenteditable] {
+        font: inherit;
+        padding: 12px;
+        border: 1px solid rgba(29, 29, 29, 0.24);
+        background: rgba(255, 255, 255, 0.95);
+      }
+
+      textarea {
+        min-height: 120px;
+        resize: vertical;
+      }
+
+      [contenteditable] {
+        min-height: 120px;
+      }
+
+      code {
+        background: rgba(29, 29, 29, 0.08);
+        padding: 2px 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>song typer test page</h1>
+      <p>
+        use this page to verify the extension on clean editable elements. expected behavior:
+        typing in the text input, textarea, and contenteditable box should trigger notes; typing
+        in the password field should not.
+      </p>
+      <p>
+        open Firefox devtools for both the page and the extension background worker. the content
+        console should log <code>[song-typer][content]</code> lines, and the worker console should
+        log <code>[song-typer][background]</code>, <code>[song-typer][sequencer]</code>, and
+        <code>[song-typer][audio]</code> lines.
+      </p>
+
+      <section class="grid">
+        <div class="card">
+          <label>
+            text input
+            <input type="text" placeholder="type here to trigger notes" />
+          </label>
+        </div>
+
+        <div class="card">
+          <label>
+            textarea
+            <textarea placeholder="typing here should also trigger notes"></textarea>
+          </label>
+        </div>
+
+        <div class="card">
+          <label>
+            password input
+            <input type="password" placeholder="typing here should stay silent" />
+          </label>
+        </div>
+
+        <div class="card">
+          <div class="label">
+            contenteditable editor
+            <div contenteditable="true" spellcheck="false">
+              type in this editable region to test the contenteditable path
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+  </html>

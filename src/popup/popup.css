@@ -1,0 +1,70 @@
+:root {
+  color-scheme: light;
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(circle at top, rgba(255, 209, 102, 0.5), transparent 55%),
+    linear-gradient(180deg, #f4eee1 0%, #e4d7bc 100%);
+  color: #2e2419;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+.popup-shell {
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 1.4rem;
+}
+
+p {
+  margin: 0 0 12px;
+  line-height: 1.4;
+}
+
+.popup-status {
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid rgba(46, 36, 25, 0.18);
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.popup-stack {
+  display: grid;
+  gap: 12px;
+}
+
+.popup-row,
+.popup-field {
+  display: grid;
+  gap: 6px;
+}
+
+.popup-toggle {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+
+.popup-field select,
+.popup-field input[type="range"],
+.popup-button {
+  width: 100%;
+}
+
+.popup-button,
+.popup-field select {
+  border: 1px solid rgba(46, 36, 25, 0.18);
+  background: rgba(255, 255, 255, 0.72);
+  padding: 8px 10px;
+  color: inherit;
+}
+
+.popup-host {
+  margin: 0;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
